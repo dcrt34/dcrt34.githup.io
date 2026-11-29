@@ -1,73 +1,222 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ibrahim Kahlout - Data & BI Analyst</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
-        header { background: #003366; color: #fff; text-align: center; padding: 2.5rem 1rem; }
-        header h1 { margin: 0; font-size: 2.3rem; }
-        header p { font-size: 1.1rem; opacity: 0.9; margin-top: 8px; }
-        .badge { background: #e0a96d; color: #000; padding: 5px 14px; border-radius: 15px; font-weight: bold; font-size: 0.9rem; display: inline-block; margin-top: 10px; }
-        .container { max-width: 900px; margin: 25px auto; padding: 0 20px; }
-        .card { background: #fff; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        .card h3 { color: #003366; margin-top: 0; border-bottom: 2px solid #f0f0f0; padding-bottom: 8px; }
-        .btn { display: inline-block; background: #003366; color: #fff; padding: 9px 18px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; margin-right: 8px; }
-        .btn:hover { background: #002244; }
-        footer { text-align: center; padding: 20px; color: #777; font-size: 0.9rem; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrahim Kahlout | Data & BI Analyst</title>
+<meta name="description" content="Data & BI Analyst in Riyadh. Power BI, DAX, Power Query.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--line:#22304b;--text:#e8edf6;--muted:#9aa8c2;--accent:#2dd4bf;--warn:#fb7185}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Tajawal','Inter',sans-serif;line-height:1.8}
+html[lang=en] body{font-family:'Inter','Tajawal',sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1050px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .links{display:flex;gap:22px;align-items:center;font-size:15px;color:var(--muted)}
+nav .links a:hover{color:var(--accent)}
+.logo{font-weight:800;font-family:'Inter',sans-serif}
+.logo span{color:var(--accent)}
+#lang{background:none;border:1px solid var(--line);color:var(--text);padding:4px 12px;border-radius:999px;cursor:pointer;font:inherit;font-size:13px}
+#lang:hover{border-color:var(--accent);color:var(--accent)}
+.hero{padding:90px 0 60px}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:2px 14px;border-radius:999px;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:640px;color:var(--muted);font-size:18px;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--accent);color:#04201c;font-weight:700;padding:10px 24px;border-radius:10px}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--text);margin-inline-start:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:30px;color:var(--accent);font-family:'Inter',sans-serif}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:60px 0}
+h2{font-size:30px;margin-bottom:8px}
+h2 small{color:var(--accent);font-size:15px;font-family:'Inter',sans-serif;margin-inline-end:10px}
+.sub{color:var(--muted);margin-bottom:26px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav .links .hide{display:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{background:#0f2a2b;border:1px solid #1d4a48;color:#7ff0e0;padding:2px 12px;border-radius:999px;font-size:13px;font-family:'Inter',sans-serif}
+.group{margin-bottom:16px}
+.group h4{font-size:14px;color:var(--muted);font-weight:500}
+.project{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:30px}
+.project .body{padding:26px}
+.project h3{font-size:24px;margin-bottom:6px}
+.project .q{color:var(--muted);margin-bottom:14px}
+.shot{display:block;border-top:1px solid var(--line);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-family:'Inter',sans-serif}
+.kpi b.neg{color:var(--warn)}
+.kpi span{font-size:13px;color:var(--muted)}
+.insight{border-inline-start:3px solid var(--accent);padding:4px 14px;margin:14px 0;color:#cfe;background:rgba(45,212,191,.06);border-radius:4px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:36px;text-align:center}
+.contact p{color:var(--muted);margin:8px 0 22px}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+[data-en]{display:none}
+html[lang=en] [data-ar]{display:none}
+html[lang=en] [data-en]{display:revert}
+html[lang=en]{direction:ltr}
+</style>
 </head>
 <body>
 
-<header>
-    <h1>Ibrahim Kahlout</h1>
-    <p>Data & Business Intelligence Analyst | First Class Honors</p>
-    <span class="badge">Power BI & DAX Specialist</span>
-</header>
+<header><div class="wrap"><nav>
+  <a href="#top" class="logo">Ibrahim<span>.</span>K</a>
+  <div class="links">
+    <a href="#about" class="hide"><span data-ar>نبذة</span><span data-en>About</span></a>
+    <a href="#work" class="hide"><span data-ar>الأعمال</span><span data-en>Work</span></a>
+    <a href="#contact"><span data-ar>تواصل</span><span data-en>Contact</span></a>
+    <button id="lang" type="button" aria-label="Switch language">EN / عربي</button>
+  </div>
+</nav></div></header>
 
-<div class="container">
-    <div class="card">
-        <h3>About Me</h3>
-        <p>Graduate in Business Intelligence & Data Analytics with <strong>First Class Honors</strong>. Specialized in transforming raw operational data into interactive, dynamic Power BI dashboards to support strategic decision-making.</p>
-        <p><strong>Core Skills:</strong> Power BI, DAX, Advanced Excel (Power Query, Pivot Tables), Operations Reporting, Basic Python & SQL.</p>
-    </div>
+<main id="top">
+<div class="wrap">
 
-    <div class="card">
-        <h3>Featured Project: Workforce & HR Analytics Dashboard</h3>
-        <p><strong>Tools Used:</strong> Power BI, DAX, Power Query, Advanced Excel</p>
-        <p>Designed and built a comprehensive workforce and salary intelligence dashboard tracking key HR metrics, department salary distributions, and active employee tracking.</p>
-        
-        <!-- صورة الداشبورد المباشرة -->
-        <img src="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true" alt="HR Dashboard Preview" style="width:100%; border-radius:6px; margin-top:10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-
-        <a href="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true" target="_blank" class="btn" style="margin-top: 15px;">View Full Dashboard Image</a>
-    </div>
-
-    <div class="card">
-        <h3>Project: Saudi E-Commerce Profit & ROAS Dashboard</h3>
-        <p><strong>Tools Used:</strong> Power BI, DAX, Power Query</p>
-        <p>Analyzed e-commerce performance across Saudi cities (May - Oct 2026), products, and ad platforms. For Riyadh, total sales reached 41.84K with net profit at -56.18K, ROAS at 0.57, and refund rate at 11.64%.</p>
-
-        <img src="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-11-27%20170819.png?raw=true" alt="Saudi E-Commerce Profit & ROAS Dashboard Preview" style="width:100%; border-radius:6px; margin-top:10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-
-        <a href="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-11-27%20170819.png?raw=true" target="_blank" class="btn" style="margin-top: 15px;">View Full Dashboard Image</a>
-    </div>
-
-    <div class="card">
-        <h3>Contact & Links</h3>
-        <p>📍 Riyadh, Saudi Arabia</p>
-        <p>💼 Seeking Data & BI Analyst roles focused on Power BI, DAX, and data-driven decisions 💼.</p>
-        <!-- رابط لينكد إن الخاص بك -->
-        <a href="https://www.linkedin.com/in/ibrahim-alkahlut-8b379a339/" target="_blank" class="btn">LinkedIn Profile</a>
-    </div>
+<div class="hero">
+  <span class="badge"><span data-ar>متاح لفرص العمل · الرياض</span><span data-en>Open to roles · Riyadh</span></span>
+  <h1>
+    <span data-ar>إبراهيم كحلوت<br><em>محلل بيانات وذكاء أعمال</em></span>
+    <span data-en>Ibrahim Kahlout<br><em>Data & BI Analyst</em></span>
+  </h1>
+  <p>
+    <span data-ar>خريج ذكاء الأعمال وتحليل البيانات بمرتبة الشرف الأولى. أحوّل بيانات التشغيل الخام إلى لوحات Power BI تفاعلية تساعد على اتخاذ القرار.</span>
+    <span data-en>Business Intelligence & Data Analytics graduate with First Class Honors. I turn raw operational data into interactive Power BI dashboards that support decisions.</span>
+  </p>
+  <a class="btn" href="#work"><span data-ar>شاهد أعمالي</span><span data-en>View my work</span></a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/ibrahim-alkahlut-8b379a339/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 
-<footer>
-    <p>© 2026 Ibrahim Kahlout. Built for KAFD Professional Outreach.</p>
-</footer>
-    
-<script data-goatcounter="https://dcrt34.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<div class="stats">
+  <div class="stat"><b>3</b><span data-ar>مشاريع بتحليل كامل</span><span data-en>Full analysis projects</span></div>
+  <div class="stat"><b>3</b><span data-ar>أدوات أساسية: Power BI · DAX · Power Query</span><span data-en>Core tools: Power BI · DAX · Power Query</span></div>
+  <div class="stat"><b>3</b><span data-ar>مجالات: مالية · موارد بشرية · تجارة إلكترونية</span><span data-en>Domains: Finance · HR · E-commerce</span></div>
+  <div class="stat"><b>1st</b><span data-ar>مرتبة الشرف الأولى</span><span data-en>Class Honors</span></div>
+</div>
+
+<section id="about">
+  <h2><small>01</small><span data-ar>نبذة عني</span><span data-en>About me</span></h2>
+  <p class="sub"><span data-ar>كيف أشتغل ومع أي أدوات.</span><span data-en>How I work and with which tools.</span></p>
+  <div class="about">
+    <div>
+      <p>
+        <span data-ar>أبدأ من السؤال اللي يحتاجه صاحب القرار، ثم أنظّف البيانات وأحضّرها في Power Query، وأبني القياسات بـ DAX، وأنتهي بلوحة تُقرأ في ثوانٍ وتنتهي بتوصية واضحة.</span>
+        <span data-en>I start from the question the decision-maker actually has, prepare the data in Power Query, build the measures in DAX, and finish with a dashboard that reads in seconds and ends in a clear recommendation.</span>
+      </p>
+    </div>
+    <div>
+      <div class="group"><h4><span data-ar>تحليل وتصور</span><span data-en>Analysis & visualization</span></h4>
+        <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Advanced Excel</span><span class="chip">Pivot Tables</span></div></div>
+      <div class="group"><h4><span data-ar>أساسيات</span><span data-en>Foundations</span></h4>
+        <div class="chips"><span class="chip">Python (basic)</span><span class="chip">SQL (basic)</span><span class="chip">Operations Reporting</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2><small>02</small><span data-ar>الأعمال</span><span data-en>Work</span></h2>
+  <p class="sub"><span data-ar>كل مشروع: السؤال، الأدوات، النتيجة.</span><span data-en>Each project: the question, the tools, the result.</span></p>
+
+  <article class="project">
+    <div class="body">
+      <h3><span data-ar>لوحة الميزانية مقابل الفعلي وتحليل الانحرافات في المصروفات</span><span data-en>Budget vs. Actual Expense & Variance Dashboard</span></h3>
+      <div class="chips" style="margin:0 0 12px">
+        <span class="chip" style="background:#2a2410;border-color:#6b5a1c;color:#ffd666"><span data-ar>مشروع تدريبي · بيانات محاكاة</span><span data-en>Training project · simulated data</span></span>
+      </div>
+      <p class="q">
+        <span data-ar>مشروع تدريبي بنيته لأتدرب على لوحات الإدارة المالية، وبياناته مولّدة للتدريب وليست بيانات شركة حقيقية. يجاوب على سؤال تسأله كل إدارة مالية: أين تنحرف المصروفات عن الميزانية، وأي الأقسام والبنود تسبب ذلك؟ يغطي 24 شهرًا (يناير 2024 – ديسمبر 2025) ويقارن الفعلي بالميزانية حسب الشهر والبند والقسم.</span>
+        <span data-en>A training project I built to practise executive finance reporting. The data is simulated for practice and is not from a real company. It answers a question every finance team asks: where does spending drift from budget, and which departments and categories cause it? It covers 24 months (Jan 2024 – Dec 2025) and compares actual to budget by month, category and department.</span>
+      </p>
+      <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div>
+      <div class="kpis">
+        <div class="kpi"><b>52M</b><span data-ar>إجمالي المصروفات الفعلية</span><span data-en>Total actual expenses</span></div>
+        <div class="kpi"><b>52M</b><span data-ar>إجمالي ميزانية المصروفات</span><span data-en>Total expense budget</span></div>
+        <div class="kpi"><b class="neg">312K</b><span data-ar>الانحراف (0.60%)</span><span data-en>Variance (0.60%)</span></div>
+        <div class="kpi"><b>18M</b><span data-ar>صافي الربح</span><span data-en>Net profit</span></div>
+      </div>
+      <div class="insight">
+        <span data-ar>على مدى سنتين، بقيت المصروفات الفعلية ضمن حدود 0.60% من الميزانية. الرواتب هي أكبر بند صرفًا، وقسما المبيعات والعمليات هما الأكبر بين الأقسام، وبالتالي أي انحراف صغير فيهما يحرّك الإجمالي أكثر من غيرهما.</span>
+        <span data-en>Over two years, actual spending stayed within 0.60% of budget. Salaries are the largest category, and Sales and Operations are the largest departments, so even a small drift there moves the total more than anywhere else.</span>
+      </div>
+      <p class="q" style="font-size:13px;margin:0">
+        <span data-ar>ملاحظة: البيانات محاكاة لأغراض التدريب فقط، والأرقام لا تخص أي جهة.</span>
+        <span data-en>Note: simulated data for practice only; the figures do not belong to any organisation.</span>
+      </p>
+    </div>
+    <a class="shot" href="finance-dashboard.png" target="_blank" rel="noopener">
+      <img loading="lazy" alt="Budget vs. Actual Expense & Variance Dashboard" src="finance-dashboard.png">
+    </a>
+  </article>
+
+  <article class="project">
+    <div class="body">
+      <h3><span data-ar>تحليل ربحية التجارة الإلكترونية في السعودية و ROAS</span><span data-en>Saudi E-Commerce Profit & ROAS Dashboard</span></h3>
+      <p class="q">
+        <span data-ar>هل الإعلانات تحقق ربحًا فعلًا؟ تحليل المبيعات عبر المدن السعودية والمنتجات ومنصات الإعلان (مايو – أكتوبر 2026).</span>
+        <span data-en>Are ads actually paying off? Sales analysed across Saudi cities, products and ad platforms (May – Oct 2026).</span>
+      </p>
+      <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div>
+      <div class="kpis">
+        <div class="kpi"><b>41.84K</b><span data-ar>إجمالي مبيعات الرياض</span><span data-en>Riyadh total sales</span></div>
+        <div class="kpi"><b class="neg">-56.18K</b><span data-ar>صافي الربح</span><span data-en>Net profit</span></div>
+        <div class="kpi"><b class="neg">0.57</b><span>ROAS</span></div>
+        <div class="kpi"><b>11.64%</b><span data-ar>نسبة المرتجعات</span><span data-en>Refund rate</span></div>
+      </div>
+      <div class="insight">
+        <span data-ar>ROAS أقل من 1 يعني أن كل ريال إعلان يرجّع أقل من ريال مبيعات، لذلك صافي الربح سالب رغم وجود مبيعات.</span>
+        <span data-en>A ROAS below 1 means every unit spent on ads returns less than that in sales, which is why net profit is negative despite healthy sales.</span>
+      </div>
+    </div>
+    <a class="shot" href="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-11-27%20170819.png?raw=true" target="_blank" rel="noopener">
+      <img loading="lazy" alt="Saudi E-Commerce Profit & ROAS Dashboard" src="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-11-27%20170819.png?raw=true">
+    </a>
+  </article>
+
+  <article class="project">
+    <div class="body">
+      <h3><span data-ar>لوحة تحليل القوى العاملة والرواتب</span><span data-en>Workforce & HR Analytics Dashboard</span></h3>
+      <p class="q">
+        <span data-ar>لوحة لمتابعة مؤشرات الموارد البشرية وتوزيع الرواتب حسب الأقسام وحالة الموظفين النشطين.</span>
+        <span data-en>A dashboard tracking HR metrics, salary distribution by department and active employees.</span>
+      </p>
+      <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Advanced Excel</span></div>
+      <!-- TODO: add 2-3 KPI cards from the dashboard here, same markup as the project above -->
+    </div>
+    <a class="shot" href="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true" target="_blank" rel="noopener">
+      <img loading="lazy" alt="Workforce & HR Analytics Dashboard" src="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true">
+    </a>
+  </article>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2><span data-ar>نتحدث عن فرصتك القادمة؟</span><span data-en>Let's talk about your next opportunity</span></h2>
+    <p><span data-ar>أبحث عن أدوار محلل بيانات وذكاء أعمال تركّز على Power BI و DAX والقرارات المبنية على البيانات.</span><span data-en>I'm looking for Data & BI Analyst roles focused on Power BI, DAX and data-driven decisions.</span></p>
+    <a class="btn" href="https://www.linkedin.com/in/ibrahim-alkahlut-8b379a339/" target="_blank" rel="noopener">LinkedIn</a>
+    <!-- TODO: add email: <a class="btn ghost" href="mailto:YOUR@EMAIL">Email</a> -->
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer><div class="wrap">© 2026 Ibrahim Kahlout · Riyadh, Saudi Arabia</div></footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('lang'),h=document.documentElement;
+  function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}}
+  var saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
+  set(saved);
+  btn.addEventListener('click',function(){set(h.lang==='ar'?'en':'ar')});
+})();
+</script>
 </body>
 </html>
