@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ibrahim Kahlout | Data & BI Analyst</title>
-<meta name="description" content="Data & BI Analyst in Riyadh. Power BI, DAX, Power Query.">
+<meta name="description" content="Power BI and Excel reporting services for businesses in Riyadh, Saudi Arabia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -63,6 +63,21 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:v
 html[lang=en] [data-ar]{display:none}
 html[lang=en] [data-en]{display:revert}
 html[lang=en]{direction:ltr}
+
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.service-card,.price-card,.step-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.service-card h3,.price-card h3{font-size:20px;margin-bottom:8px}
+.service-card p,.price-card p,.step-card p{color:var(--muted);font-size:15px}
+.service-card ul,.price-card ul{padding-inline-start:20px;margin-top:12px;color:var(--muted);font-size:14px}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.price{font-size:28px;font-weight:800;color:var(--accent);font-family:'Inter',sans-serif;margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.step-no{font-size:13px;color:var(--accent);font-family:'Inter',sans-serif;font-weight:800}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.contact-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn.whatsapp{background:#25D366;color:#062b17}
+@media(max-width:600px){.contact{padding:24px 18px}.hero{padding:62px 0 40px}nav .links{gap:12px;font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -72,7 +87,8 @@ html[lang=en]{direction:ltr}
   <div class="links">
     <a href="#about" class="hide"><span data-ar>نبذة</span><span data-en>About</span></a>
     <a href="#work" class="hide"><span data-ar>الأعمال</span><span data-en>Work</span></a>
-    <a href="#contact"><span data-ar>تواصل</span><span data-en>Contact</span></a>
+    <a href="#services" class="hide"><span data-ar>الخدمات</span><span data-en>Services</span></a>
+    <a href="#contact"><span data-ar>اطلب خدمة</span><span data-en>Get a quote</span></a>
     <button id="lang" type="button" aria-label="Switch language">EN / عربي</button>
   </div>
 </nav></div></header>
@@ -81,7 +97,7 @@ html[lang=en]{direction:ltr}
 <div class="wrap">
 
 <div class="hero">
-  <span class="badge"><span data-ar>متاح لفرص العمل · الرياض</span><span data-en>Open to roles · Riyadh</span></span>
+  <span class="badge"><span data-ar>أساعد المنشآت على فهم بياناتها · الرياض</span><span data-en>Helping businesses understand their data · Riyadh</span></span>
   <h1>
     <span data-ar>إبراهيم الكحلوت<br><em>محلل بيانات وذكاء أعمال</em></span>
     <span data-en>Ibrahim Kahlout<br><em>Data & BI Analyst</em></span>
@@ -117,6 +133,68 @@ html[lang=en]{direction:ltr}
       <div class="group"><h4><span data-ar>أساسيات</span><span data-en>Foundations</span></h4>
         <div class="chips"><span class="chip">Python (basic)</span><span class="chip">SQL (basic)</span><span class="chip">Operations Reporting</span></div></div>
     </div>
+  </div>
+</section>
+
+
+<section id="services">
+  <h2><small>03</small><span data-ar>الخدمات</span><span data-en>Services</span></h2>
+  <p class="sub"><span data-ar>تقارير عملية تساعدك على متابعة نشاطك وفهم أرقامك.</span><span data-en>Practical reporting to help you monitor your business and understand your numbers.</span></p>
+  <div class="service-grid">
+    <article class="service-card">
+      <h3><span data-ar>تقارير المبيعات</span><span data-en>Sales Reporting</span></h3>
+      <p><span data-ar>متابعة المبيعات والمنتجات والفروع والاتجاهات الشهرية.</span><span data-en>Track sales, products, branches and monthly trends.</span></p>
+      <ul><li><span data-ar>إجمالي المبيعات والطلبات</span><span data-en>Total sales and orders</span></li><li><span data-ar>أفضل المنتجات والفترات</span><span data-en>Top products and periods</span></li><li><span data-ar>مقارنات الأداء</span><span data-en>Performance comparisons</span></li></ul>
+    </article>
+    <article class="service-card">
+      <h3><span data-ar>تقارير المصروفات والميزانية</span><span data-en>Budget & Expense Reporting</span></h3>
+      <p><span data-ar>مقارنة المصروف الفعلي بالميزانية ومتابعة الانحرافات.</span><span data-en>Compare actual spending with budget and monitor variances.</span></p>
+      <ul><li><span data-ar>الفعلي مقابل المخطط</span><span data-en>Actual vs. budget</span></li><li><span data-ar>توزيع المصروفات</span><span data-en>Expense breakdown</span></li><li><span data-ar>الفروقات حسب القسم أو البند</span><span data-en>Variances by department or category</span></li></ul>
+    </article>
+    <article class="service-card">
+      <h3><span data-ar>لوحات مؤشرات الأداء</span><span data-en>KPI Dashboards</span></h3>
+      <p><span data-ar>عرض المؤشرات المهمة في لوحة واحدة سهلة المتابعة.</span><span data-en>Bring key performance indicators into one easy-to-follow dashboard.</span></p>
+      <ul><li><span data-ar>مؤشرات متفق عليها مع العميل</span><span data-en>Agreed business metrics</span></li><li><span data-ar>متابعة الأهداف</span><span data-en>Target tracking</span></li><li><span data-ar>تقارير تفاعلية</span><span data-en>Interactive reports</span></li></ul>
+    </article>
+    <article class="service-card">
+      <h3><span data-ar>تنظيف وتجهيز البيانات</span><span data-en>Data Cleaning & Preparation</span></h3>
+      <p><span data-ar>تنظيم ملفات Excel وتجهيزها للتحليل وإعداد التقارير.</span><span data-en>Organise Excel files and prepare data for analysis and reporting.</span></p>
+      <ul><li><span data-ar>معالجة التكرار والقيم الناقصة</span><span data-en>Handle duplicates and missing values</span></li><li><span data-ar>توحيد التنسيقات</span><span data-en>Standardise formats</span></li><li><span data-ar>تجهيز البيانات للتقارير</span><span data-en>Prepare data for reporting</span></li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2><small>04</small><span data-ar>باقات مبدئية</span><span data-en>Starting Packages</span></h2>
+  <p class="sub"><span data-ar>أسعار استرشادية للمشاريع الصغيرة؛ السعر النهائي يتحدد بعد مراجعة البيانات ونطاق العمل.</span><span data-en>Indicative starting prices for small projects. Final pricing depends on the data and project scope.</span></p>
+  <div class="price-grid">
+    <article class="price-card">
+      <h3><span data-ar>تقرير Excel</span><span data-en>Excel Report</span></h3>
+      <div class="price"><span data-ar>يبدأ من 150 ر.س</span><span data-en>From SAR 150</span></div>
+      <p><span data-ar>تنظيم البيانات وتقرير واضح بالنتائج الأساسية.</span><span data-en>Organised data and a clear report with key results.</span></p>
+    </article>
+    <article class="price-card">
+      <h3><span data-ar>لوحة Power BI</span><span data-en>Power BI Dashboard</span></h3>
+      <div class="price"><span data-ar>يبدأ من 350 ر.س</span><span data-en>From SAR 350</span></div>
+      <p><span data-ar>لوحة تفاعلية من صفحة واحدة لملف بيانات واحد منظم.</span><span data-en>One-page interactive dashboard using one structured data file.</span></p>
+    </article>
+    <article class="price-card">
+      <h3><span data-ar>تقرير متكامل</span><span data-en>Complete Report</span></h3>
+      <div class="price"><span data-ar>يبدأ من 500 ر.س</span><span data-en>From SAR 500</span></div>
+      <p><span data-ar>تحليل أوسع ومؤشرات وملاحظات مكتوبة حسب احتياج المشروع.</span><span data-en>Broader analysis, KPIs and written observations tailored to the project.</span></p>
+    </article>
+  </div>
+  <p class="note"><span data-ar>الأسعار لا تشمل الأعمال الإضافية أو تحديثات البيانات الدورية أو تراخيص Power BI المدفوعة. يتم الاتفاق على النطاق قبل البدء.</span><span data-en>Prices exclude extra scope, recurring data refreshes and paid Power BI licences. Scope is agreed before work begins.</span></p>
+</section>
+
+<section id="process">
+  <h2><small>05</small><span data-ar>كيف نعمل؟</span><span data-en>How It Works</span></h2>
+  <p class="sub"><span data-ar>خطوات واضحة من فهم احتياجك إلى تسليم التقرير.</span><span data-en>Clear steps from understanding your needs to delivering the report.</span></p>
+  <div class="steps">
+    <div class="step-card"><div class="step-no">01</div><h3><span data-ar>فهم الاحتياج</span><span data-en>Understand</span></h3><p><span data-ar>نحدد الأسئلة والمؤشرات التي تريد متابعتها.</span><span data-en>We define the questions and metrics you need.</span></p></div>
+    <div class="step-card"><div class="step-no">02</div><h3><span data-ar>مراجعة البيانات</span><span data-en>Review Data</span></h3><p><span data-ar>نراجع شكل الملفات وجودة البيانات ونطاق العمل.</span><span data-en>We review file structure, data quality and scope.</span></p></div>
+    <div class="step-card"><div class="step-no">03</div><h3><span data-ar>البناء والتحليل</span><span data-en>Build & Analyse</span></h3><p><span data-ar>نجهز البيانات ونبني التقرير والمؤشرات المتفق عليها.</span><span data-en>We prepare the data and build the agreed report and metrics.</span></p></div>
+    <div class="step-card"><div class="step-no">04</div><h3><span data-ar>المراجعة والتسليم</span><span data-en>Review & Deliver</span></h3><p><span data-ar>نراجع النتائج معك ونسلم الملفات المتفق عليها.</span><span data-en>We review the results with you and deliver the agreed files.</span></p></div>
   </div>
 </section>
 
@@ -193,7 +271,7 @@ html[lang=en]{direction:ltr}
         <span data-en>A dashboard tracking HR metrics, salary distribution by department and active employees.</span>
       </p>
       <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Advanced Excel</span></div>
-      <!-- TODO: add 2-3 KPI cards from the dashboard here, same markup as the project above -->
+      <p class="q" style="font-size:14px"><span data-ar>يمكن إضافة مؤشرات رقمية مختارة هنا بعد التحقق من قيمها في لوحة المشروع.</span><span data-en>Selected KPI figures can be added here after verifying them against the project dashboard.</span></p>
     </div>
     <a class="shot" href="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true" target="_blank" rel="noopener">
       <img loading="lazy" alt="Workforce & HR Analytics Dashboard" src="https://github.com/dcrt34/dcrt34.githup.io/blob/main/Screenshot%202026-07-29%20230911.png?raw=true">
@@ -201,19 +279,24 @@ html[lang=en]{direction:ltr}
   </article>
 </section>
 
+
 <section id="contact">
   <div class="contact">
-    <h2><span data-ar>نتحدث عن فرصتك القادمة؟</span><span data-en>Let's talk about your next opportunity</span></h2>
-    <p><span data-ar>أبحث عن أدوار محلل بيانات وذكاء أعمال تركّز على Power BI و DAX والقرارات المبنية على البيانات.</span><span data-en>I'm looking for Data & BI Analyst roles focused on Power BI, DAX and data-driven decisions.</span></p>
-    <a class="btn" href="https://www.linkedin.com/in/ibrahim-alkahlut-8b379a339/" target="_blank" rel="noopener">LinkedIn</a>
-    <!-- TODO: add email: <a class="btn ghost" href="mailto:YOUR@EMAIL">Email</a> -->
+    <h2><span data-ar>هل تحتاج إلى تقرير يوضح أرقام مشروعك؟</span><span data-en>Need a report that makes your business numbers clear?</span></h2>
+    <p><span data-ar>أرسل لي نبذة عن نشاطك والبيانات التي تريد تحليلها، وسأراجع احتياجك وأقترح نطاق العمل والتكلفة المناسبة.</span><span data-en>Tell me about your business and the data you want analysed. I’ll review your needs and suggest a suitable scope and price.</span></p>
+    <div class="contact-actions">
+      <a class="btn whatsapp" href="https://wa.me/966541789019?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1." target="_blank" rel="noopener"><span data-ar>تواصل عبر واتساب</span><span data-en>Contact on WhatsApp</span></a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/ibrahim-alkahlut-8b379a339/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="note"><span data-ar>لا ترسل بيانات شخصية أو مالية حساسة عبر رسالة عامة. يمكن الاتفاق على طريقة آمنة لمشاركة الملفات عند بدء العمل.</span><span data-en>Please do not send sensitive personal or financial data in a public message. We can agree on a secure way to share files when a project begins.</span></p>
   </div>
 </section>
+
 
 </div>
 </main>
 
-<footer><div class="wrap">© 2026 Ibrahim Kahlout · Riyadh, Saudi Arabia</div></footer>
+<footer><div class="wrap">© 2026 Ibrahim Kahlout · <span data-ar>خدمات التقارير وتحليل البيانات</span><span data-en>Reporting & Data Analytics Services</span> · Riyadh, Saudi Arabia</div></footer>
 
 <script>
 (function(){
